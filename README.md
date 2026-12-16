@@ -2,22 +2,31 @@
 
 **Glow With Hope. Every Step Forward Matters.**
 
-<image-placeholder />
-
 HOPEO AI is an AI-powered recovery support platform designed to make personalized, accessible, and empathetic recovery guidance available through intelligent conversational technology.
 
 The platform combines conversational artificial intelligence, real-time voice interaction, and recovery-focused response mechanisms to create an accessible digital support experience for individuals navigating substance use recovery.
 
-Built around the principles of responsible AI and aligned with **United Nations Sustainable Development Goal 3.5**, HOPEO AI explores how emerging AI technologies can contribute to substance abuse prevention, recovery awareness, and accessible digital support.
+Developed as a **BeSmart Hackathon project**, HOPEO AI explores how emerging AI technologies can contribute to substance abuse prevention, recovery awareness, and accessible digital support.
 
-<details>
-</details>
+The project aligns with **United Nations Sustainable Development Goal 3.5**, which focuses on strengthening the prevention and treatment of substance abuse.
 
-## Recognition
+---
 
-**TreeHacks 2026 — Best Use of AI Winner**
+## Project Overview
 
-Recognized at TreeHacks 2026 for its application of artificial intelligence to a socially meaningful problem.
+| Category | Details |
+|---|---|
+| Project | HOPEO AI |
+| Domain | Artificial Intelligence / Healthcare Technology |
+| Project Type | Hackathon Project |
+| Event | BeSmart Hackathon |
+| Frontend | React, Vite |
+| Backend | Python, FastAPI |
+| AI Integration | OpenAI API |
+| Voice Technology | OpenAI Realtime API |
+| Communication | WebRTC |
+| Styling | Tailwind CSS |
+| License | MIT |
 
 ---
 
@@ -39,12 +48,14 @@ Users can interact with the platform through:
 
 - **AI Text Conversations:** Interactive, recovery-focused conversations.
 - **Real-Time Voice Assistance:** Natural voice interactions powered by the OpenAI Realtime API.
-- **Context-Aware Responses:** AI-generated responses tailored to the user's messages.
+- **Context-Aware Responses:** AI-generated responses tailored to user input.
 - **Safety-Oriented Interaction:** Domain-specific behavioral constraints designed to keep conversations within the platform's intended scope.
 
 HOPEO AI is intended as a supplemental digital support resource, not a replacement for professional healthcare or rehabilitation services.
 
-## Core Capabilities
+---
+
+## Core Features
 
 ### 1. Specialized Conversational AI
 
@@ -69,7 +80,7 @@ Voice interaction is implemented using the OpenAI Realtime API and WebRTC.
 
 ### 3. Intelligent Text Communication
 
-The platform also supports conventional text-based interaction through a REST API.
+The platform supports conventional text-based interaction through a REST API.
 
 - Asynchronous HTTP requests.
 - Structured JSON communication.
@@ -170,7 +181,7 @@ One of the central technical components of HOPEO AI is its WebRTC-based voice in
 
 Instead of routing continuous audio through the application backend, the system uses a session-based connection between the browser and OpenAI's Realtime infrastructure.
 
-**Communication workflow:**
+### Communication Workflow
 
 1. The browser captures microphone input.
 2. The frontend generates a WebRTC session offer.
@@ -185,7 +196,7 @@ This architecture reduces backend audio-processing overhead and supports more re
 
 ## API Reference
 
-### Text Chat
+### Text Chat Endpoint
 
 | Property | Description |
 |---|---|
@@ -208,6 +219,8 @@ This architecture reduces backend audio-processing overhead and supports more re
   "reply": "Every step forward matters. Reaching out is a positive step."
 }
 ```
+
+*Example response for documentation purposes.*
 
 ### Voice Communication
 
@@ -238,6 +251,8 @@ HopeoAI/
 └── README.md
 ```
 
+*Directory descriptions are conceptual; refer to the source files for implementation details.*
+
 ---
 
 ## Getting Started
@@ -247,43 +262,78 @@ HopeoAI/
 - Python 3.11+
 - Poetry
 - Node.js and NPM
+- Git
 - OpenAI API key
 
-### Backend Setup
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Shikhar-ii/HopeoAI.git
 
-cd HopeoAI/backend
+cd HopeoAI
+```
 
+### 2. Backend Setup
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Create the environment configuration:
+
+```bash
 cp .env.example .env
+```
 
+Configure your OpenAI API key in the `.env` file.
+
+Install dependencies:
+
+```bash
 poetry install
+```
 
+Start the backend server:
+
+```bash
 poetry run uvicorn app.main:app --reload --port 8000
 ```
 
-Configure your OpenAI API key in the backend environment file.
-
-### Frontend Setup
+### 3. Frontend Setup
 
 Open a separate terminal:
 
 ```bash
 cd HopeoAI/frontend
-
-cp .env.example .env.development
-
-npm install
-
-npm run dev
 ```
 
-Configure the frontend API URL:
+Create the frontend environment configuration:
+
+```bash
+cp .env.example .env.development
+```
+
+Configure the backend URL:
 
 ```env
 VITE_API_URL=http://localhost:8000
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the frontend:
+
+```bash
+npm run dev
+```
+
+The frontend and backend should now be running locally.
 
 ---
 
@@ -299,6 +349,7 @@ The project explores the potential of artificial intelligence to:
 - Encourage recovery-oriented conversations.
 - Expand access to interactive support technologies.
 - Promote responsible applications of AI in behavioral health.
+- Explore the role of conversational AI in substance abuse prevention and recovery awareness.
 
 ### Responsible Use
 
@@ -306,9 +357,24 @@ HOPEO AI is a supplemental digital support platform. It does not provide clinica
 
 ---
 
+## Project Development
+
+Developed as part of the **BeSmart Hackathon**, HOPEO AI explores the intersection of artificial intelligence, healthcare technology, and social impact.
+
+The project demonstrates an application of:
+
+- Conversational artificial intelligence.
+- Full-stack software engineering.
+- Real-time voice communication.
+- API integration.
+- Human-computer interaction.
+- Responsible AI development.
+
+---
+
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
 
